@@ -1,0 +1,80 @@
+:root{
+  --bg:#f6f7fb;
+  --surface:#ffffff;
+  --primary:#1557b8;
+  --accent:#2ecc71;
+  --muted:#6b7280;
+  --text:#0f172a;
+  --radius:12px;
+  --container-width:1200px;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background:var(--bg);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+.container{max-width:var(--container-width);margin:0 auto;padding:24px}
+
+.site-header{background:linear-gradient(90deg,#ffffffcc, #ffffff99);backdrop-filter:blur(6px);border-bottom:1px solid #e6e9ef}
+.header-row{display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:700;color:var(--primary);text-decoration:none;font-size:1.125rem}
+.site-nav a{margin-left:20px;color:var(--text);text-decoration:none;padding:8px;border-radius:8px}
+.site-nav a:hover,.site-nav a:focus{background:var(--surface);box-shadow:0 1px 4px rgba(16,24,40,.06)}
+
+.hero{padding:72px 0;background:linear-gradient(180deg,#1961c9,#2f74d1 60%);color:#fff}
+.hero-title{font-size:clamp(1.8rem,3.5vw,3.4rem);margin:0 0 12px;letter-spacing:-0.5px}
+.hero-sub{margin:0 0 20px;opacity:.95;max-width:720px}
+.btn{display:inline-block;background:#fff;color:var(--primary);padding:10px 18px;border-radius:999px;text-decoration:none;font-weight:700;box-shadow:0 6px 18px rgba(16,24,40,.12);transition:transform .15s ease,box-shadow .15s ease}
+.btn:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(16,24,40,.16)}
+
+.section{padding:48px 0}
+h2{margin:0 0 12px}
+.muted{color:var(--muted);margin-bottom:16px}
+
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:18px}
+.feature-card{background:var(--surface);padding:18px;border-radius:12px;box-shadow:0 8px 30px rgba(16,24,40,.06);min-height:120px}
+.feature-card h3{margin:0 0 8px}
+.feature-card p{margin:0;color:var(--muted)}
+
+/* remove carousel-specific controls; keep captions and grid layout */
+.team-grid{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
+.team-item{background:var(--surface);padding:12px 14px;border-radius:10px;box-shadow:0 6px 20px rgba(16,24,40,.06);min-width:120px;text-align:center}
+
+/* Hide any leftover gallery area if present */
+.gallery{display:none}
+
+/* filter buttons */
+.carousel-filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin:18px 0}
+.filter-btn{background:transparent;border:1px solid rgba(16,24,40,0.06);padding:8px 12px;border-radius:999px;cursor:pointer;color:var(--text);font-weight:600}
+.filter-btn.active{background:var(--primary);color:#fff;border-color:transparent;box-shadow:0 8px 30px rgba(21,87,184,0.12)}
+.filter-btn:focus{outline:3px solid rgba(99,123,255,0.18);outline-offset:2px}
+
+.site-footer{padding:20px 0;background:transparent;color:var(--muted);text-align:center}
+
+/* Lightbox */
+.lightbox{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(2,6,23,0.7);z-index:9999;padding:20px}
+.lightbox[aria-hidden="false"]{display:flex}
+.lightbox-img{max-width:90%;max-height:80vh;border-radius:8px;box-shadow:0 30px 80px rgba(2,6,23,.7)}
+.lightbox-caption{color:#fff;margin-top:12px;text-align:center}
+.lightbox-close{position:absolute;top:20px;right:20px;background:transparent;border:0;color:#fff;font-size:28px;cursor:pointer}
+
+/* subtle focus ring for interactive gallery */
+.gallery-item img:focus{outline:3px solid rgba(99,123,255,0.18);outline-offset:4px}
+
+/* Responsive tweaks */
+@media (max-width:600px){
+  .site-nav{display:none}
+  .gallery-item img{height:140px}
+  .container{padding:16px}
+}
+
+/* Accessibility focus */
+a:focus{outline:3px solid #cfe3ff;outline-offset:2px}
+

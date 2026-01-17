@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Friends — Memories & Moments</title>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-row">
+            <a class="brand" href="index.html">Friends</a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a href="#home">Home</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="about.html">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <h1 class="hero-title">Friends — Memories & Moments</h1>
+                <p class="hero-sub">A simple, tasteful collection celebrating our friendship. Stories, photos, and the moments that matter — presented clearly and professionally.</p>
+                <p><a class="btn" href="about.html">Learn More</a></p>
+            </div>
+        </section>
+
+        <section id="features" class="container section">
+            <h2>What you'll find here</h2>
+            <div class="features">
+                <article class="feature-card">
+                    <h3>Memories</h3>
+                    <p>Curated highlights and short captions that capture meaningful moments.</p>
+                </article>
+                <article class="feature-card">
+                    <h3>Stories</h3>
+                    <p>Short notes and memories from friends — easy to read and share.</p>
+                </article>
+                <article class="feature-card">
+                    <h3>Privacy</h3>
+                    <p>A simple private collection for friends — just photos and good memories.</p>
+                </article>
+            </div>
+        </section>
+
+        
+
+        <section id="about" class="container section">
+            <h2>About Our Group</h2>
+            <p>We are friends who love learning, sharing and creating memories. This site showcases highlights from our time together.</p>
+        </section>
+
+        <section id="contact" class="container section">
+            <h2>Contact</h2>
+            <p class="muted">Want to contribute photos or stories? Email <a href="mailto:maheshpoojari496@gmail.com">maheshpoojari496@gmail.com</a>.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Friends. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+        <button class="lightbox-close" aria-label="Close">×</button>
+        <img class="lightbox-img" alt="" />
+        <p class="lightbox-caption"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
